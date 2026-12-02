@@ -6,8 +6,8 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `seasons` | 17 | 10 | 0 | 100.0% | **PASS** |
 | `bakers` | 204 | 13 | 0 | 100.0% | **PASS** |
-| `episodes` | 161 | 8 | 0 | 100.0% | **PASS** |
-| `performances` | 1224 | 11 | 0 | 100.0% | **PASS** |
+| `episodes` | 164 | 8 | 0 | 100.0% | **PASS** |
+| `performances` | 1236 | 11 | 0 | 100.0% | **PASS** |
 
 ## Column Gaps Detail
 
@@ -17,7 +17,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | `series_number` | 0 | 0.0% | OK | Complete |
 | `year` | 0 | 0.0% | OK | Complete |
-| `winner` | 1 | 5.9% | CONDITIONAL | In-progress series champion not yet crowned (crowned in finale). |
+| `winner` | 0 | 0.0% | OK | In-progress series champion not yet crowned (crowned in finale). |
 | `hosts` | 0 | 0.0% | OK | Complete |
 | `judges` | 0 | 0.0% | OK | Complete |
 | `network` | 0 | 0.0% | OK | Complete |
@@ -37,7 +37,7 @@
 | `gender` | 0 | 0.0% | OK | Complete |
 | `occupation` | 0 | 0.0% | OK | Baker occupation unlisted or retired. |
 | `hometown` | 0 | 0.0% | OK | Hometown unrecorded or broad region specified. |
-| `overall_placement` | 5 | 2.5% | CONDITIONAL | Active contestants still in competition in in-progress broadcast series. |
+| `overall_placement` | 0 | 0.0% | OK | Active contestants still competing in an in-progress broadcast series have null placement. |
 | `image_url` | 0 | 0.0% | OK | Complete |
 | `latitude` | 0 | 0.0% | OK | Complete |
 | `longitude` | 0 | 0.0% | OK | Complete |

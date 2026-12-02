@@ -577,7 +577,7 @@ def build_seasons(ray_seasons_path: Path) -> list[dict[str, Any]]:
         s17 = Season(
             series_number=17,
             year=2026,
-            winner=None,
+            winner="Moyin Odeniran",
             hosts=["Alison Hammond", "Noel Fielding"],
             judges=["Nigella Lawson", "Paul Hollywood"],
             network="Channel 4",
