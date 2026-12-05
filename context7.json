@@ -1,0 +1,9 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": ":cake: The Great British Bake Off Dataset & AI Training Corpus :pie: <img src=\"dev/images/thegreatbritishbakeoff hex.png\" align=\"right\" height=\"240\" alt=\"thegreatbritishbakeoff hex sticker\" />",
+  "description": "A comprehensive tidy dataset and AI training corpus for The Great British Bake Off",
+  "folders": [
+    "docs",
+    "tidytuesday"
+  ]
+}
